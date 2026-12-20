@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 420" font-family="Noto Sans Armenian,Arial,sans-serif" font-size="17" fill="#153f42" stroke-linejoin="round">
+<title>Առաջադրանք №1 · կոնագլանական ռեդուկտորի կինեմատիկական սխեմա</title>
+<desc>Մուտքը աջից է։ Կոնական զույգը շարժումը փոխանցում է միջանկյալ լիսեռին, գլանականը՝ ձախ ելքին։</desc>
+<defs>
+<g id="bearing" stroke="#385254" stroke-width="1.7" fill="#fdfbf4"><path d="M-21 -9h13V9h-13zM8 -9h13V9H8z"/><path d="M-21 -9l13 18m-13 0 13-18M8 -9 21 9M8 9 21-9"/></g>
+<path id="flow" d="M-6 5 0-5 6 5" stroke="#fff" fill="none" stroke-width="2"/>
+<pattern id="hatch" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(35)"><path d="M0 0V7" stroke="#517977" stroke-width="1"/></pattern></defs>
+<path d="M36 102H469V379H36Z" stroke="#749390" stroke-width="1.5" stroke-dasharray="6 4" fill="#ffffff" fill-opacity=".55"/>
+<path d="M133 380V33" stroke="#a94d23" stroke-width="10"/>
+<path d="M294 102V379" stroke="#0a6b60" stroke-width="10"/>
+<path d="M372 312H544" stroke="#275786" stroke-width="10"/>
+<use href="#flow" x="133" y="145"/><use href="#flow" x="294" y="240"/><use href="#flow" transform="translate(411 312) rotate(-90)"/>
+<g stroke="#a94d23" stroke-width="2.5" fill="#f7dcc4"><path d="M57 18l76 14 76-14v29l-76-15-76 15z"/><path d="M118 95l6-24h18l6 24" fill="#fffaf4"/><path d="M65 173H261V215H65z"/></g>
+<g stroke="#0a6b60" stroke-width="2.5" fill="#ceebe1"><path d="M261 169h66v50h-66z"/><path d="M196 253H392V285L365 294H223L196 285Z"/></g>
+<g stroke="#275786" stroke-width="2.5" fill="#dce8f6"><path d="M365 294 392 285V339L365 330Z"/><rect x="520" y="279" width="99" height="66" rx="8"/></g>
+<g fill="none" stroke="#385254" stroke-width="1.4"><path d="M133 102H294M133 379H294" stroke-dasharray="3 4"/><path d="M294 312 392 285M294 312 392 339" stroke-dasharray="3 3"/><path d="M506 312H520M190 45l32 22H248M196 272H174L162 306"/></g>
+<use href="#bearing" x="133" y="102"/><use href="#bearing" x="294" y="102"/><use href="#bearing" x="133" y="379"/><use href="#bearing" x="294" y="379"/>
+<use href="#bearing" transform="translate(437 312) rotate(90)"/><use href="#bearing" transform="translate(469 312) rotate(90)"/>
+<g font-weight="700"><text x="260" y="72" fill="#a94d23">Ելք · թիակ</text><text x="568" y="318" text-anchor="middle" fill="#275786" font-size="16">Շարժիչ</text>
+<text x="90" y="147" fill="#a94d23">III</text><text x="309" y="144" fill="#0a6b60">II</text><text x="494" y="298" fill="#275786">I</text>
+<text x="130" y="200" text-anchor="middle">97</text><text x="294" y="200" text-anchor="middle">23</text><text x="294" y="279" text-anchor="middle">76</text><text x="379" y="318" font-size="15" text-anchor="middle">20</text></g>
+<text x="492" y="187">Գլանական</text><text x="492" y="210">զույգ</text><path d="M328 194H480" stroke="#325b59"/>
+<text x="167" y="323">Կոնական</text><text x="167" y="346">զույգ</text><text x="515" y="372" fill="#275786">Մուտք</text>
+</svg>

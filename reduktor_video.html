@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ee">
+  <meta name="description" content="Տարբերակ 4-ի շարժաբերի աշխատանքը՝ շարժիչից մինչև թիակ։ Հայերեն տեսադաս՝ լիսեռների պտույտի, ատամնազույգերի, փոխանցման հաշվարկի և A3 գծագրի մասին։">
+  <title>Շարժիչից մինչև թիակ․ ինչպես է աշխատում երկաստիճան ռեդուկտորը · Մեքենամասերի տեսություն</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:light;font:16px/1.65 "Noto Sans Armenian",system-ui,sans-serif;color:#243f35;background:#f6f5ee;--ink:#243f35;--muted:#52665a;--line:#cfd8cc;--paper:#fffef8;--green:#286149}
+    *{box-sizing:border-box}body{margin:0}a{color:var(--green);text-underline-offset:.2em}button,input,select{font:inherit}
+    :focus-visible{outline:3px solid #ae7018;outline-offset:3px}[hidden]{display:none!important}
+    .skip{position:absolute;left:12px;top:-8em;background:white;padding:9px}.skip:focus{top:8px}
+    main,nav.crumbs{width:min(1280px,calc(100% - 64px));margin-inline:auto}
+    nav.crumbs{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem;padding:24px 0;font-size:.85rem;border-bottom:1px solid var(--line)}
+    nav a{text-decoration:none}nav a:hover,.seek:hover{text-decoration:underline}
+    header{padding:30px 0 22px}header p{margin:0;color:var(--muted);font-size:.92rem}
+    h1,h2,h3{line-height:1.35}h1{font-size:clamp(1.6rem,3vw,2.7rem);margin:.25em 0 .4em;letter-spacing:-.03em}
+    h2{font-size:1.2rem;margin:0 0 14px}h3{font-size:1rem;margin:0}
+    .columns{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(230px,1fr);gap:24px;align-items:start}
+    .player,.panel{border-radius:14px;overflow:hidden}.player{color:#fff;background:#1f3930}
+    video{display:block;width:100%;aspect-ratio:16/9;background:#11231d}.toolbar{padding:15px 18px}
+    .toolbar p{margin:0 0 .5em}.toolbar p:empty{display:none}.now{font-size:.95rem;font-weight:650}.controls{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem 1.25rem;font-size:.86rem}
+    .controls a{color:#e4ecb9}.controls select{background:#fff;color:var(--ink);margin-inline-start:.35em;border-radius:5px}
+    .panel{border:1px solid var(--line);padding:19px;background:var(--paper)}
+    .chapters{list-style:none;padding:0;margin:0}.chapters li+li{border-top:1px solid var(--line)}
+    .seek{display:flex;gap:14px;align-items:baseline;text-decoration:none;line-height:1.5;color:var(--ink)}
+    .chapter-link{padding:10px 8px;font-size:.92rem;border-radius:5px}.chapter-link[aria-current]{color:#144e35;background:#e5f0df}
+    time{color:var(--green);font-size:.82rem;font-weight:650;font-variant-numeric:tabular-nums;flex-shrink:0}
+    .below{margin:36px 0 64px}.resources ul{margin:0;padding-inline-start:20px}.resources li{margin:9px 0}
+    .search{display:block;margin:12px 0 .5em;font-size:.9rem}.search input{display:block;width:100%;margin-top:.4em;padding:9px 12px;border:1px solid #93a695;border-radius:7px;background:var(--paper);color:var(--ink)}
+    .result{color:var(--muted);font-size:.86rem}.result:empty{display:none}
+    details{background:var(--paper);border:1px solid var(--line);border-radius:9px;margin:10px 0}
+    summary{padding:13px 15px;cursor:pointer;font-weight:650}.scene{padding:16px;border-top:1px solid var(--line);overflow-wrap:anywhere}
+    .scene p{margin:.65em 0 0}.scene .note{color:var(--muted);font-size:.91rem}.scene .formula{background:#edf1e5;border-radius:5px;padding:.4em .7em;font-variant-numeric:tabular-nums}
+    .scene:has([aria-current]){box-shadow:inset 3px 0 var(--green)}
+    @media(max-width:800px){.columns{grid-template-columns:1fr;gap:15px}main,nav.crumbs{width:calc(100% - 30px)}nav.crumbs{padding:14px 0}header{padding:19px 0 15px}.below{margin-top:25px}.resources{margin-top:9px}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#lesson-video">Անցնել տեսանյութին</a>
+<nav class="crumbs" aria-label="Էջի դիրքը"><a href="index.html">Մեքենամասերի տեսություն</a> / <span aria-current="page">Տեսադաս</span></nav>
+<main>
+  <header><h1>Շարժիչից մինչև թիակ․ ինչպես է աշխատում երկաստիճան ռեդուկտորը</h1><p>Տարբերակ 4 · 08:47 · 8 գլուխ · Հայերեն ձայն և ենթագրեր</p></header>
+  <div class="columns">
+    <section class="player" aria-label="Տեսանյութ">
+      <video id="lesson-video" controls playsinline preload="metadata" poster="video/poster.jpg?v=6947ad0d54c9" aria-label="Շարժիչից մինչև թիակ․ ինչպես է աշխատում երկաստիճան ռեդուկտորը">
+        <source src="video/reducer-guide.mp4?v=6947ad0d54c9" type="video/mp4">
+        <track kind="captions" src="video/reducer-guide.hy.vtt?v=6947ad0d54c9" srclang="hy" label="Հայերեն">
+        <a href="video/reducer-guide.mp4?v=6947ad0d54c9">Բացել տեսանյութը</a>
+      </video>
+      <div class="toolbar"><p class="now" id="now" hidden aria-live="polite">Շարժիչից մինչև թիակ</p>
+        <div class="controls">
+          <label id="rate-control" hidden>Արագություն <select id="rate"><option value="0.75">0,75×</option><option selected value="1">1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="2">2×</option></select></label>
+          <a href="video/reducer-guide.mp4?v=6947ad0d54c9" download>Ներբեռնել տեսանյութը (MP4)</a><a href="video/reducer-guide.hy.vtt?v=6947ad0d54c9" download>Ներբեռնել ենթագրերը (VTT)</a>
+        </div><p id="message" role="status"></p>
+      </div>
+    </section>
+    <nav class="panel" aria-labelledby="chapters-title"><h2 id="chapters-title">Տեսադասի գլուխները</h2><ol class="chapters"><li><a class="seek chapter-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=0" data-start="0"><time datetime="PT0S">00:00</time> Սխեմայի ընթերցում</a></li>
+<li><a class="seek chapter-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=54.5" data-start="54.5"><time datetime="PT54.5S">00:54</time> Պտույտի փոխանցումը</a></li>
+<li><a class="seek chapter-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=119.5" data-start="119.5"><time datetime="PT119.5S">01:59</time> Պտուտաթիվ, հզորություն և մոմենտ</a></li>
+<li><a class="seek chapter-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=209" data-start="209"><time datetime="PT209S">03:29</time> Երկու զույգերի չափերը</a></li>
+<li><a class="seek chapter-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=313" data-start="313"><time datetime="PT313S">05:13</time> Ուժերը և լարումները</a></li>
+<li><a class="seek chapter-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=382.25" data-start="382.25"><time datetime="PT382.25S">06:22</time> Լիսեռներն ու հենարանները</a></li>
+<li><a class="seek chapter-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=433" data-start="433"><time datetime="PT433S">07:13</time> A3 թերթի կառուցումը</a></li>
+<li><a class="seek chapter-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=504.5" data-start="504.5"><time datetime="PT504.5S">08:24</time> Ելքի ստուգում</a></li></ol></nav>
+  </div>
+  <div class="columns below">
+    <section aria-labelledby="transcript-title"><h2 id="transcript-title">Տեսադասի սղագրությունը</h2>
+      <label id="search-control" class="search" hidden>Որոնել սղագրության մեջ<input type="search" id="query" autocomplete="off" placeholder="Օրինակ՝ կցորդիչ" aria-controls="transcript"></label>
+      <p class="result" id="result" role="status"></p>
+      <div id="transcript"><details><summary>Սխեմայի ընթերցում</summary><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=0" data-start="0"><time datetime="PT0S">00:00</time> Շարժիչից մինչև թիակ</a></h3><p>Դիտարկենք առաջին առաջադրանքի չորրորդ տարբերակը։ Աջ կողմում շարժիչն է։ Նրա լիսեռը մեկ րոպեում կատարում է տասներկու հազար հինգ հարյուր պտույտ։ Վերևի թիակին պետք է հասցնել րոպեում յոթ հարյուր ութսուն պտույտ և քսաներկու ու կես կիլովատ հզորություն։</p><p class="note">Հետևիր շարժմանը՝ աջից դեպի ձախ վերև։</p><p class="formula">12 500 → 780 պտ/ր    Ելքում՝ 22,5 կՎտ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=17" data-start="17"><time datetime="PT17S">00:17</time> Գտիր երեք լիսեռները</a></h3><p>Սկսենք շարժիչի ծայրից։ Մտքով շարունակիր հորիզոնական գիծը դեպի ձախ։ Կհասնես առաջին փոքր անիվին։ Միջանկյալ լիսեռը կենտրոնում է։ Նրա վրա միաժամանակ ամրացված են ներքևի մեծ կոնական անիվը և վերևի փոքր գլանական անվակը։ Ձախ լիսեռը ելքայինն է։</p><p class="note">Առաջին լիսեռը հորիզոնական է։ Մյուս երկուսը զուգահեռ են։</p><p class="formula">I → II → III    Երկու ատամնազույգ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=36" data-start="36"><time datetime="PT36S">00:36</time> Որտե՞ղ են հենարանները</a></h3><p>Իրանի սահմաններին և մուտքի աջ հատվածում նկատիր խաչերով նշված հենարանները։ Զույգ առանցքակալները պահում են լիսեռը և թույլ են տալիս պտտվել։ Օգտակար գործողության գործակիցը հաշվելիս մեկ զույգի կորուստը ներառում ենք երեք անգամ՝ յուրաքանչյուր լիսեռի համար մեկ անգամ։</p><p class="note">Յուրաքանչյուր լիսեռ ունի երկու հենարան։</p><p class="formula">3 զույգ առանցքակալ    Հաշվում ենք ηառ³</p></article></details>
+<details><summary>Պտույտի փոխանցումը</summary><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=54.5" data-start="54.5"><time datetime="PT54.5S">00:54</time> Ինչո՞ւ է առաջին զույգը կոնական</a></h3><p>Մուտքի և միջանկյալ լիսեռների առանցքները հատվում են ուղիղ անկյան տակ։ Դրա համար օգտագործում ենք կոնական անիվներ։ Պատկերացրու երկու կոն, որոնց գագաթները համընկնում են։ Դրանք շփվում են ընդհանուր ծնորդով։ Ատամները փոխանցում են շարժումը մեկ առանցքից մյուսին։</p><p class="note">Կոների ընդհանուր գագաթն առանցքների հատման կետն է։</p><p class="formula">δ₁ + δ₂ = 90°    z₁ = 20    z₂ = 76</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=72.75" data-start="72.75"><time datetime="PT72.75S">01:12</time> Առաջին դանդաղեցումը</a></h3><p>Փոքր անվակի մեկ պտույտի ընթացքում կառչման տեղով անցնում է քսան ատամ։ Մեծ անիվն այդ ընթացքում կատարում է պտույտի քսան յոթանասունվեցերորդ մասը։ Ուրեմն մուտքի պտուտաթիվը բաժանում ենք երեք ամբողջ ութ տասնորդականի։</p><p class="note">Մեծ անիվի 76 ատամին համապատասխանում է անվակի 3,8 պտույտ։</p><p class="formula">u₁ = 76 / 20 = 3,8    n₂ ≈ 3 289,47 պտ/ր</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=87.75" data-start="87.75"><time datetime="PT87.75S">01:27</time> Երկրորդ զույգը վերևից</a></h3><p>Այժմ նայենք երկու զուգահեռ լիսեռների ծայրերից։ Աջ կողմի քսաներեք ատամով անվակը նույն արագությամբ է պտտվում, ինչ առաջին աստիճանի մեծ անիվը։ Ձախում իննսունյոթ ատամ կա։ Երկու անիվների շփման կետում շրջանային արագությունները հավասար են։</p><p class="note">Զուգահեռ լիսեռների արտաքին կառչման դեպքում պտույտները հակառակ են։</p><p class="formula">u₂ = 97 / 23    u₂ ≈ 4,21739</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=104.5" data-start="104.5"><time datetime="PT104.5S">01:44</time> Երկու աստիճանների համատեղ աշխատանքը</a></h3><p>Մուտքի պտուտաթիվը սկզբում բաժանում ենք առաջին փոխանցման թվին, հետո ստացվածը՝ երկրորդին։ Հետևաբար ընդհանուր փոխանցման թիվը առանձին փոխանցման թվերի արտադրյալն է։ Կոտորակները պահենք ճշգրիտ մինչև վերջին գործողությունը։</p><p class="note">Դանդաղեցումները հաջորդում են իրար։ Փոխանցման թվերը բազմապատկվում են։</p><p class="formula">u = 3,8 × 97 / 23    u ≈ 16,02609</p></article></details>
+<details><summary>Պտուտաթիվ, հզորություն և մոմենտ</summary><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=119.5" data-start="119.5"><time datetime="PT119.5S">01:59</time> Երեք պտուտաթվերը</a></h3><p>Սյունակները ցույց են տալիս երեք լիսեռների պտուտաթվերը։ Միջանկյալ լիսեռի պտուտաթիվը մոտ երեք հազար երկու հարյուր ութսունինը է։ Ելքայինը՝ յոթ հարյուր յոթանասունինը ամբողջ իննսունութ հարյուրերորդական։ Պահանջից տարբերությունը մոտ երկու հարյուրերորդական պտույտ է մեկ րոպեում։</p><p class="note">Երկու բաժանումից հետո ելքը մոտենում է տրված արժեքին։</p><p class="formula">n₂ = n₁ / u₁    n₃ = n₂ / u₂</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=138" data-start="138"><time datetime="PT138S">02:18</time> Ինչո՞ւ ենք հզորությունը հաշվում ելքից</a></h3><p>Ելքում պահանջվում է քսաներկու ու կես կիլովատ։ Մուտքում պետք է ավելի մեծ հզորություն։ Ընտրենք փակ կոնական զույգի, գլանական զույգի և հենարանների գործակիցները ձեռնարկի առաջին աղյուսակից։ Դրանց արտադրյալը ցույց է տալիս, թե մուտքի հզորության որ մասն է հասնում ելքին։</p><p class="note">Երկու կառչումներում և երեք զույգ հենարաններում էներգիայի մի մասը կորում է։</p><p class="formula">η = 0,97 × 0,98 × 0,99³    η ≈ 0,92237</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=156.75" data-start="156.75"><time datetime="PT156.75S">02:36</time> Հաշվարկային մուտքը</a></h3><p>Պահանջվող ելքը բաժանում ենք ընդհանուր օգտակար գործողության գործակցին։ Ընդունում ենք քսանչորս ամբողջ չորս տասնորդական կիլովատ։ Հիմա ստուգում ենք հակառակ ուղղությամբ։ Այս արժեքը հաջորդաբար բազմապատկելով գործակիցներով՝ ելքում ստանում ենք պահանջվածից փոքր-ինչ ավելի հզորություն։</p><p class="note">Պահանջվող մուտքը դեպի վեր ենք կլորացնում հարյուրերորդականի ճշտությամբ։</p><p class="formula">22,5 / η ≈ 24,3938 կՎտ    Pմուտք = 24,40 կՎտ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=176.25" data-start="176.25"><time datetime="PT176.25S">02:56</time> Պտույտից դեպի ռադիան</a></h3><p>Մոմենտը գտնելուց առաջ պտուտաթվից անցնենք անկյունային արագության։ Մեկ ամբողջ պտույտը երկու պի ռադիան է։ Րոպեն վայրկյանի փոխելու համար բաժանում ենք վաթսունի։ Կրճատելուց հետո մնում է պի անգամ պտուտաթիվ բաժանած երեսունի։</p><p class="note">Մեկ պտույտը 2π ռադիան է։ Րոպեում կա 60 վայրկյան։</p><p class="formula">ω = 2πn / 60    ω = πn / 30</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=191.75" data-start="191.75"><time datetime="PT191.75S">03:11</time> Ինչո՞ւ է մոմենտն աճում</a></h3><p>Հզորությունը հավասար է ոլորող մոմենտի և անկյունային արագության արտադրյալին։ Հետևաբար դանդաղ պտտվող ելքային լիսեռն ավելի մեծ մոմենտ է փոխանցում։ Մեկ միլիոն բազմապատկիչը միաժամանակ կիլովատը դարձնում է վատ, իսկ մետրը՝ միլիմետր։</p><p class="note">Հզորությունը փոքր-ինչ նվազում է, իսկ անկյունային արագությունը՝ շուրջ 16 անգամ։</p><p class="formula">T = 10⁶ P / ω    P՝ կՎտ, T՝ Ն·մմ</p></article></details>
+<details><summary>Երկու զույգերի չափերը</summary><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=209" data-start="209"><time datetime="PT209S">03:29</time> Պողպատ 45 և կարծրությունը</a></h3><p>Երկու աստիճաններում ընտրենք պողպատ քառասունհինգ՝ յուղում մխումով։ Փոքր անվակը կատարում է ավելի շատ պտույտներ։ Նրա համար ընտրել ենք ավելի մեծ կարծրություն։ Արժեքները վերցնում ենք ձեռնարկի երկրորդ գլխի առաջին աղյուսակից։</p><p class="note">Փոքր անվակի յուրաքանչյուր ատամ ավելի հաճախ է բեռնավորվում։</p><p class="formula">HB₁ = 260    HB₂ = 234    ΔHB = 26</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=225" data-start="225"><time datetime="PT225S">03:45</time> Կոնական զույգի արտաքին չափը</a></h3><p>Կոնական մեծ անիվի նախագծային տրամագիծը հաշվում ենք միջանկյալ լիսեռի մոմենտով։ Ստացվում է մոտ հարյուր իննսուն ու կես միլիմետր։ Ստանդարտ շարքից վերցնում ենք երկու հարյուր։ Բաժանում ենք յոթանասունվեց ատամի և ընտրում մոտակա մեծ ստանդարտ մոդուլը։</p><p class="note">Սկզբում ընտրում ենք ստանդարտ տրամագիծը, ապա ճշտում այն մոդուլով։</p><p class="formula">190,46 → 200 մմ    200 / 76 ≈ 2,632    mₑ = 2,75 մմ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=241.75" data-start="241.75"><time datetime="PT241.75S">04:01</time> Ինչո՞ւ կան երկու տրամագծեր</a></h3><p>Արտաքին մոդուլը բազմապատկելով ատամների թվով՝ մեծ անիվի համար ստանում ենք երկու հարյուր ինը միլիմետր։ Բայց ատամը նեղանում է դեպի գագաթը։ Միջին հատույթում բաժանարար տրամագիծն ավելի փոքր է։ Արագությունն ու ուժերը գտնելիս հենց այդ հատույթն ենք օգտագործում։</p><p class="note">Ատամի չափը փոքրանում է դեպի կոնի գագաթը։ Ուժը հաշվում ենք միջին հատույթում։</p><p class="formula">dₑ₂ = 209 մմ    d₂ = 182,875 մմ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=260" data-start="260"><time datetime="PT260S">04:20</time> Կոնի երկարությունն ու պսակը</a></h3><p>Պյութագորասի թեորեմով գտնում ենք արտաքին կոնական հեռավորությունը։ Պսակը զբաղեցնում է դրա մեկ քառորդը։ Լայնությունը պետք է տեղավորվի տասը արտաքին մոդուլի սահմանում։ Միջին հեռավորությունը կստանանք արտաքինից հանելով պսակի լայնության կեսը։</p><p class="note">Երկու արտաքին շառավիղները ուղղանկյուն եռանկյան էջերն են։</p><p class="formula">Rₑ ≈ 108,06 մմ    b = 0,25 Rₑ ≈ 27,01 մմ    b ≤ 10 mₑ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=277.25" data-start="277.25"><time datetime="PT277.25S">04:37</time> Գլանական զույգի կենտրոնները</a></h3><p>Գլանական զույգի համար նախ հաշվենք անհրաժեշտ միջառանցքային հեռավորությունը։ Ստանդարտ շարքից ընտրում ենք հարյուր ութսուն միլիմետր։ Ընդունում ենք երեք միլիմետր մոդուլ։ Կրկնակի միջառանցքային հեռավորությունը մոդուլին բաժանելիս ստանում ենք երկու անիվների ատամների գումարը։</p><p class="note">Կենտրոնների միջև հեռավորությունը երկու բաժանարար շառավիղների գումարն է։</p><p class="formula">a ≥ 166,41 մմ    a = 180 մմ    m = 3 մմ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=295.5" data-start="295.5"><time datetime="PT295.5S">04:55</time> Ատամների գումարի ստուգում</a></h3><p>Քսաներեքին գումարենք իննսունյոթ։ Ստացվում է հարյուր քսան։ Անիվների բաժանարար տրամագծերը ստանալու համար յուրաքանչյուր ատամնաքանակ բազմապատկիր երեքով։ Շառավիղների գումարը ճիշտ հարյուր ութսուն է։ Սա կարևոր ստուգում է գծագիրը սկսելուց առաջ։</p><p class="note">Փոքր անվակն ընդամենը 5 մմ-ով ավելի լայն է մեծ անիվից։</p><p class="formula">23 + 97 = 120    69 / 2 + 291 / 2 = 180</p></article></details>
+<details><summary>Ուժերը և լարումները</summary><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=313" data-start="313"><time datetime="PT313S">05:13</time> Կոնական զույգի ուժերը</a></h3><p>Շրջանային ուժը գտնելու համար մոմենտը բաժանում ենք միջին բաժանարար շառավղին։ Քանի որ առանցքները փոխուղղահայաց են, անվակի շառավղային ուժը մեծ անիվի առանցքային ուժին է հավասար ըստ մեծության։ Այդ ուժը կարևոր է միջանկյալ լիսեռի հենարաններն ընտրելիս։</p><p class="note">Նույն ուժը մի լիսեռի համար շառավղային է, մյուսի համար՝ առանցքային։</p><p class="formula">Fₜ = 2T₁ / d₁    Fᵣ₁ = Fₐ₂    Fₐ₁ = Fᵣ₂</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=330" data-start="330"><time datetime="PT330S">05:30</time> Գլանական զույգի ուժերը</a></h3><p>Երկրորդ աստիճանում աշխատում է միջանկյալ լիսեռի մոմենտը։ Երկու անգամ այդ մոմենտը բաժանում ենք փոքր անիվի վաթսունինը միլիմետր տրամագծին։ Շառավղային բաղադրիչը ստանում ենք շրջանային ուժը բազմապատկելով քսան աստիճանի տանգենսով։</p><p class="note">Ուղղատամ անիվները առանցքային ուժ չեն առաջացնում այս մոդելում։</p><p class="formula">Fₜ = 2T₂ / 69    Fᵣ = Fₜ tan 20°</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=345.5" data-start="345.5"><time datetime="PT345.5S">05:45</time> Ատամի մակերևույթի ստուգում</a></h3><p>Ատամները հպվում են փոքր մակերևույթով։ Շատ կրկնվող հպումները կարող են վնասել այդ մակերևույթը։ Երկու աստիճանների հաշվարկային կոնտակտային լարումները համեմատում ենք թույլատրելի արժեքի հետ։ Երկուսն էլ փոքր են սահմանից՝ մեր ընդունած բեռնվածքի դեպքում։</p><p class="note">Ուղղատամ զույգի սահմանը որոշում է ավելի փոքր թույլատրելի լարումը։</p><p class="formula">[σH] = 489,09 Ն/մմ²    σH ≤ [σH]</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=363.5" data-start="363.5"><time datetime="PT363.5S">06:03</time> Ատամի հիմքի ստուգում</a></h3><p>Այժմ պատկերացրու մեկ ատամը որպես հիմքում ամրացված փոքր հեծան։ Շրջանային ուժը ձգտում է ծռել այն։ Ատամի ձևի գործակիցը ընտրելու համար կոնական զույգում նախ որոշում ենք համարժեք ատամնաքանակները։ Արդյունքները ստուգում ենք յուրաքանչյուր անիվի սեփական թույլատրելի լարման համեմատ։</p><p class="note">Ծռման սահմանը կախված է տվյալ անիվի նյութից։ Ստուգում ենք բոլոր չորս անիվները։</p><p class="formula">[σF₁] ≈ 267,43 Ն/մմ²    [σF₂] ≈ 240,69 Ն/մմ²</p></article></details>
+<details><summary>Լիսեռներն ու հենարանները</summary><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=382.25" data-start="382.25"><time datetime="PT382.25S">06:22</time> Լիսեռների տրամագծերը</a></h3><p>Լիսեռը սկզբում հաշվում ենք միայն ոլորումով։ Արմատի տակ դնում ենք տասնվեց անգամ տվյալ մոմենտը, բաժանած պիի և թույլատրելի շոշափող լարման արտադրյալին։ Խորանարդ արմատից հետո ընտրում ենք հաջորդ մեծ ստանդարտ տրամագիծը։</p><p class="note">Միայն ոլորումով ստացված չափերը կլորացնում ենք դեպի վեր։</p><p class="formula">d = ∛(16T / π[τ])    25 / 30 / 40 մմ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=398.25" data-start="398.25"><time datetime="PT398.25S">06:38</time> Երեք աստիճան յուրաքանչյուր լիսեռի վրա</a></h3><p>Առանցքակալի նստեցման համար հիմնական տրամագծին ավելացրու հինգ միլիմետր, իսկ անիվի համար՝ տասը։ Օրինակ, ելքային լիսեռի հիմնական տրամագիծը քառասուն է։ Հետևաբար առանցքակալը պետք է ունենա քառասունհինգ միլիմետր ներքին տրամագիծ։</p><p class="note">Լիսեռի ելուստը թույլ է տալիս առանցքակալն ու անիվը դնել իրենց տեղերում։</p><p class="formula">dառ = d + 5 մմ    dան = d + 10 մմ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=415.5" data-start="415.5"><time datetime="PT415.5S">06:55</time> Առանցքակալների ընտրությունը</a></h3><p>Առաջին երկու լիսեռների համար ընտրում ենք շառավղա հենարանային գնդիկավոր առանցքակալներ։ Երրորդի համար ընդունում ենք շառավղային տեսակ։ Պետք է նաև պարզել, թե թիակն ինչ արտաքին բեռ է հաղորդում։ Մուտքի բարձր պտուտաթվի համար արագության սահմանը պետք է ստուգել արտադրողի տվյալներով։</p><p class="note">Կոնական զույգի երկու լիսեռների վրա էլ առանցքային ուժ կա։</p><p class="formula">I · 36306    II · 36307    III · 309</p></article></details>
+<details><summary>A3 թերթի կառուցումը</summary><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=433" data-start="433"><time datetime="PT433S">07:13</time> Ինչպե՞ս սկսել A3 թերթը</a></h3><p>Գծագրի վրա մեկ միլիմետրը համապատասխանում է իրական երկու միլիմետրին։ Նախ գծիր երկու զուգահեռ առանցքները։ Ձախ լիսեռի կենտրոնը ցանցի սկզբից հարյուր երկու միլիմետր աջ է։ Միջանկյալինը՝ հարյուր իննսուներկու։ Երկուսի միջև թղթի վրա իննսուն միլիմետր է։</p><p class="note">Կոորդինատների սկիզբը ցանցի ձախ ստորին անկյունն է։</p><p class="formula">Մասշտաբ՝ 1:2    180 մմ → 90 մմ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=450.75" data-start="450.75"><time datetime="PT450.75S">07:30</time> Կառուցիր կոնական զույգը</a></h3><p>Ներքևից չափիր իննսուներկու միլիմետր և անցկացրու հորիզոնական գիծ դեպի աջ։ Հատման կետը երկու կոների ընդհանուր գագաթն է։ Արտաքին կետը գտնելու համար աջ չափիր մեծ անիվի շառավղի կեսը, իսկ վեր՝ փոքր անվակի շառավղի կեսը։</p><p class="note">Մուտքի առանցքը հատում է միայն միջանկյալ լիսեռի առանցքը։</p><p class="formula">O = (192, 92) մմ    Δx = 52,25 մմ    Δy = 13,75 մմ</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=467.5" data-start="467.5"><time datetime="PT467.5S">07:47</time> Տեղադրիր գլանական անիվները</a></h3><p>Հիմա անցիր վերևի զույգին։ Ուղղանկյունների համար օգտագործիր գագաթային տրամագծերը և պսակների լայնությունները՝ մասշտաբով կիսված։ Ստուգիր, որ կապույտ բաժանարար գծերը համընկնեն կառչման տեղում։ Գագաթների փոքր վերածածկումը ցույց է տալիս ատամների կառչումը։</p><p class="note">Միևնույն հորիզոնականի վրա ձախում մեծ անիվն է, աջում՝ անվակը։</p><p class="formula">y = 159 մմ    Ձախ՝ 148,5 × 22,5    Աջ՝ 37,5 × 25</p></article><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=486.5" data-start="486.5"><time datetime="PT486.5S">08:06</time> Հենարաններն ու պատերը</a></h3><p>Տեղադրիր վեց հենարանները։ Տարբերիր հաշվարկված տրամագիծը և նախագծողի ընտրած առանցքային դիրքը։ Հենարանների միջև հեռավորությունը փոխելու դեպքում կփոխվեն ուժերի բազուկները։ Դրա համար դիրքերը ճշտելուց հետո պետք է հաշվել հենարանային հակազդումները։</p><p class="note">Հենարանների դիրքերն ընտրված են նախնական դասավորության համար։</p><p class="formula">Իրանի պատ՝ 8 մմ    Կափարիչ՝ 7 մմ</p></article></details>
+<details><summary>Ելքի ստուգում</summary><article class="scene"><h3><a class="seek scene-link" href="video/reducer-guide.mp4?v=6947ad0d54c9#t=504.5" data-start="504.5"><time datetime="PT504.5S">08:24</time> Ամբողջ շարժաբերը մեկ պատկերում</a></h3><p>Վերջում մեկ անգամ հետևիր ամբողջ շղթային։ Շարժիչը պտտում է կոնական անվակը։ Մեծ կոնական անիվն ու փոքր գլանական անվակը նստած են միևնույն լիսեռին։ Մեծ գլանական անիվը պտտում է ելքային լիսեռը և թիակը։ Հաշվարկված պտուտաթիվը կլորացնելիս ստանում ենք յոթ հարյուր ութսուն, իսկ հզորությունը բավարարում է առաջադրանքի պահանջը։</p><p class="note">Կոնական զույգը փոխում է պտույտի առանցքը։ Երկու զույգերն էլ նվազեցնում են պտուտաթիվը։</p><p class="formula">12 500 → 3 289,47    → 779,98 պտ/ր    P₃ ≈ 22,506 կՎտ</p></article></details></div>
+    </section>
+    <aside class="panel resources"><h2>Սխեման, հաշվարկն ու գծագիրը</h2><ul>
+      <li><a href="bacatrutyun.html#scheme">Շարժաբերի սխեման՝ մասերի անուններով</a></li>
+      <li><a href="kinematik_hashvark.html">Ռեդուկտորի ամբողջ հաշվարկը</a></li>
+      <li><a href="bacatrutyun.html">Քայլ առ քայլ բացատրություն</a></li>
+      <li><a href="harmanadasum_A3.html">Ռեդուկտորի հարմարադասումը</a></li>
+      <li><a href="harmanadasum_A3.pdf">Տպել A3 գծագիրը (PDF)</a></li>
+    </ul></aside>
+  </div>
+</main>
+<script>
+(() => {
+  const byId = id => document.getElementById(id);
+  const video = byId('lesson-video'), rate = byId('rate'), query = byId('query');
+  const chapters = [...document.querySelectorAll('.chapter-link')];
+  const scenes = [...document.querySelectorAll('.scene-link')];
+  for (const id of ['now', 'rate-control', 'search-control']) byId(id).hidden = false;
+
+  function markCurrent(links) {
+    const current = links.findLast(link => Number(link.dataset.start) <= video.currentTime);
+    for (const link of links) {
+      if (link === current) link.setAttribute('aria-current', 'time');
+      else link.removeAttribute('aria-current');
+    }
+    return current;
+  }
+  function update() {
+    markCurrent(chapters);
+    const current = markCurrent(scenes);
+    if (current) {
+      const title = current.lastChild.textContent.trim();
+      if (byId('now').textContent !== title) byId('now').textContent = title;
+    }
+  }
+  video.addEventListener('timeupdate', update);
+  video.addEventListener('loadedmetadata', update);
+  video.addEventListener('error', () => { byId('message').textContent = 'Տեսանյութը չբեռնվեց։ Փորձիր ներբեռնել MP4 ֆայլը։'; });
+  rate.addEventListener('change', () => { video.playbackRate = Number(rate.value); });
+  video.addEventListener('ratechange', () => { rate.value = String(video.playbackRate); });
+
+  let pendingSeek = null;
+  function seek(start, play) {
+    const apply = () => {
+      pendingSeek = null;
+      video.currentTime = Math.min(start, video.duration);
+      if (play) video.play().catch(() => { byId('message').textContent = 'Շարունակելու համար սեղմիր նվագարկման կոճակը։'; });
+      update();
+    };
+    if (pendingSeek) video.removeEventListener('loadedmetadata', pendingSeek);
+    if (video.readyState >= 1) apply();
+    else {
+      pendingSeek = apply;
+      video.addEventListener('loadedmetadata', apply, {once:true});
+      if (video.networkState === video.NETWORK_EMPTY) video.load();
+    }
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('.seek');
+    if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    history.replaceState(null, '', '#t=' + link.dataset.start);
+    seek(Number(link.dataset.start), true);
+    video.scrollIntoView({block:'center'});
+    video.focus({preventScroll:true});
+  });
+  const initial = location.hash.match(/^#t=(\d+(?:\.\d+)?)$/);
+  if (initial) seek(Number(initial[1]), false);
+  update();
+
+  const normalize = text => text.normalize('NFKC').toLocaleLowerCase('hy').replace(/և/g, 'եւ');
+  const groups = [...document.querySelectorAll('#transcript details')];
+  const items = [...document.querySelectorAll('.scene')].map(node => ({node, text:normalize(node.textContent + ' ' + node.closest('details').querySelector('summary').textContent)}));
+  let openBeforeSearch = null;
+  query.addEventListener('input', () => {
+    const words = normalize(query.value.trim()).split(/\s+/).filter(Boolean);
+    if (words.length && !openBeforeSearch) openBeforeSearch = groups.filter(group => group.open);
+    let matches = 0;
+    for (const {node, text} of items) {
+      node.hidden = !words.every(word => text.includes(word));
+      if (!node.hidden) matches++;
+    }
+    for (const group of groups) {
+      group.hidden = !group.querySelector('.scene:not([hidden])');
+      if (words.length) group.open = !group.hidden;
+      else if (openBeforeSearch) group.open = openBeforeSearch.includes(group);
+    }
+    if (!words.length) openBeforeSearch = null;
+    byId('result').textContent = words.length ? (matches ? 'Գտնված քայլերի քանակը՝ ' + matches : 'Համընկնում չկա։ Փորձիր այլ բառ։') : '';
+  });
+})();
+</script>
+</body>
+</html>
